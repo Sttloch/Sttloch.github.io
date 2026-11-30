@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juan of All Trades · Leonardo Castillo</title>
+  <meta name="description" content="Leading a 10-person team to ship a playable 3D game in one week.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="../../index.html">Leonardo Castillo</a>
+      <ul>
+        <li><a href="../../design/index.html">Design</a></li>
+        <li><a href="../../production/index.html">Production</a></li>
+        <li><a href="mailto:ldcastillov1@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="case-head">
+      <div class="wrap">
+        <span class="eyebrow">3D simulation · LAGS Game Jam 2026 · Unity</span>
+        <h1>Juan of All Trades</h1>
+        <p class="lead">10 people, one week, one playable 3D game, and a team organized to make that deadline.</p>
+        <div class="links"><a class="btn btn-primary" href="https://jamontteam.itch.io/juan-of-all-trades">Play on itch.io</a></div>
+        <div class="case-media">
+          <img src="../../assets/img/juan-of-all-trades/hero.webp" alt="Juan of All Trades: an isometric view of Juan's small apartment" width="1024" height="640">
+        </div>
+        <dl class="fact-box">
+          <div><dt>My role</dt><dd>Director and programmer</dd></div>
+          <div><dt>Team</dt><dd>10 people</dd></div>
+          <div><dt>Deadline</dt><dd>One week</dd></div>
+          <div><dt>Tools</dt><dd>Unity · Trello · GitHub</dd></div>
+        </dl>
+        <div class="role-jump">
+          <a class="tag" href="#production">Production</a><a class="tag" href="#code">Code</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="production">
+      <div class="wrap">
+        <h2>Production</h2>
+        <h3>The challenge</h3>
+        <p>Ship a playable 3D game in one week with a team of 10 people: a short humorous simulation about the job struggles of Latin American migrants. With that many people and that little time, the real risk wasn't the code; it was people waiting on each other.</p>
+
+        <h3>How I organized the team</h3>
+        <ul class="list">
+          <li><strong>Groups by skill and by need.</strong> I split the 10 people into groups based on what each person was good at and what the development needed at each moment, so every group owned a clear part of the game.</li>
+          <li><strong>Trello as the single source of truth.</strong> Every task lived on the board, so anyone could see what was in progress, what was blocked and what was done.</li>
+          <li><strong>Daily meetings.</strong> With one week, a problem found on Wednesday had to be solved on Wednesday. Short daily check-ins kept the groups in sync and surfaced blockers early.</li>
+          <li><strong>Directing and programming at the same time.</strong> I also programmed the core systems, so I could make scope calls with a clear view of what each feature actually cost.</li>
+        </ul>
+
+        <div class="callout">
+          <p><strong>Result:</strong> the team delivered a playable 3D game on time, published on itch.io.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="code">
+      <div class="wrap">
+        <h2>Code</h2>
+        <p>I programmed the core systems in Unity and C#: progression, character stats and a day cycle. Jobs and their requirements are defined as <strong>ScriptableObjects</strong>, so the team could add or tune jobs without touching code, which mattered with ten people editing content in parallel.</p>
+        <h3>What I learned</h3>
+        <ul>
+          <li>On a short deadline, data-driven content (ScriptableObjects) is a production tool, not just a coding style.</li>
+          <li>Daily syncs cost minutes and save days when 10 people share one week.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><a href="../../production/index.html">← Back to Production</a> · <a href="../../design/index.html">Game Design</a></div></footer>
+</body>
+</html>

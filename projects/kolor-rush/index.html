@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kolor Rush · Leonardo Castillo</title>
+  <meta name="description" content="A 2.5D puzzle platformer where every color does something different depending on the surface it touches.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="../../index.html">Leonardo Castillo</a>
+      <ul>
+        <li><a href="../../design/index.html">Design</a></li>
+        <li><a href="../../production/index.html">Production</a></li>
+        <li><a href="mailto:ldcastillov1@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="case-head">
+      <div class="wrap">
+        <span class="eyebrow">2.5D puzzle platformer · Unity</span>
+        <h1>Kolor Rush</h1>
+        <p class="lead">Three colors, one rule: each color does something different depending on what it touches.</p>
+        <div class="case-media">
+          <img src="../../assets/img/kolor-rush/gameplay.webp" alt="Kolor Rush gameplay: the player character moving through a dark crystal cave" width="640" height="360">
+        </div>
+        <dl class="fact-box">
+          <div><dt>My role</dt><dd>Game designer, programmer and director</dd></div>
+          <div><dt>Team</dt><dd>A team of 3: a sound designer, an artist and me</dd></div>
+          <div><dt>Context</dt><dd>University assignment</dd></div>
+          <div><dt>Engine</dt><dd>Unity</dd></div>
+          <div><dt>Inspiration</dt><dd><em>Nihilumbra</em></dd></div>
+        </dl>
+        <div class="role-jump">
+          <a class="tag" href="#design">Design</a><a class="tag" href="#code">Code</a><a class="tag" href="#production">Production</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="design">
+      <div class="wrap">
+        <h2>Design</h2>
+        <h3>The challenge</h3>
+        <p>Each color had 2 to 3 functions. The risk with that many abilities is a game that feels random: players try everything until something works. I wanted players to <em>predict</em> what a color would do before they used it.</p>
+
+        <h3>The rule: one color, different effect per surface</h3>
+        <p>Inspired by <em>Nihilumbra</em>, every color reacts to the surface you paint. Once players learn the surfaces, every new combination is readable.</p>
+
+        <div class="table-wrap">
+          <table class="matrix">
+            <caption class="muted" style="caption-side: bottom; text-align: left; padding-top: 8px;">What each color does on each surface.</caption>
+            <thead>
+              <tr><th scope="col">Color</th><th scope="col">Floor / on use</th><th scope="col">Wall</th><th scope="col">Special object</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="blue">Blue</th>
+                <td>Creates a bubble you can stand on: it rises, then pops after a while</td>
+                <td>Turns special walls liquid so you can pass through them</td>
+                <td class="empty">—</td>
+              </tr>
+              <tr>
+                <th scope="row" class="green">Green</th>
+                <td>Leaves a splash that launches you into a jump</td>
+                <td>Grows plants that keep you bouncing</td>
+                <td class="empty">—</td>
+              </tr>
+              <tr>
+                <th scope="row" class="yellow">Yellow</th>
+                <td>Makes you faster</td>
+                <td class="empty">—</td>
+                <td>Transmits energy that powers puzzle mechanisms</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Level design</h3>
+        <p>We built just enough levels to show every mechanic properly. Each level <strong>introduces</strong> a color, <strong>tests</strong> it on its own, and then <strong>combines</strong> it with the colors you already know: speed from yellow plus a green bounce, or a blue bubble to reach a wall you then turn liquid.</p>
+
+        <img class="case-media" src="../../assets/img/kolor-rush/hero.webp" alt="Kolor Rush: a glowing crystal cave level" width="1024" height="576" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section" id="code">
+      <div class="wrap">
+        <h2>Code</h2>
+        <p>I programmed the color system in Unity: what each color does depends on the surface it hits, so floors, walls and special objects each respond to the color in their own way. That kept the rule from the design visible in the code too, and made adding a new surface or color a contained change.</p>
+      </div>
+    </section>
+
+    <section class="section" id="production">
+      <div class="wrap">
+        <h2>Production</h2>
+        <p>I directed a small multidisciplinary team of 3 (sound, art and design/programming) for a university assignment, scoping the game to the number of levels needed to show each color's design clearly.</p>
+        <h3>What I learned</h3>
+        <ul>
+          <li>A single, consistent rule (color × surface) teaches more than a tutorial.</li>
+          <li>Scoping to "enough levels to prove the mechanics" let a 3-person team finish with polish instead of breadth.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><a href="../../design/index.html">← Back to Game Design</a> · <a href="../../production/index.html">Production</a></div></footer>
+</body>
+</html>

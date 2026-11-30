@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Puppeteer · D&amp;D encounter design · Leonardo Castillo</title>
+  <meta name="description" content="A Dungeons &amp; Dragons boss encounter built around invisible walls that reward investigation and punish rushing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="../../index.html">Leonardo Castillo</a>
+      <ul>
+        <li><a href="../../design/index.html">Design</a></li>
+        <li><a href="../../production/index.html">Production</a></li>
+        <li><a href="mailto:ldcastillov1@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="case-head">
+      <div class="wrap">
+        <span class="eyebrow">Dungeons &amp; Dragons · encounter design</span>
+        <h1>The Puppeteer</h1>
+        <p class="lead">A boss fight where the most important part of the map is the part nobody can see.</p>
+        <dl class="fact-box">
+          <div><dt>My role</dt><dd>Dungeon Master: designer of the encounter, map and rules</dd></div>
+          <div><dt>Context</dt><dd>Online campaign, running games as DM since 2019</dd></div>
+          <div><dt>Tools</dt><dd>FoundryVTT (play) · 5eTools (building encounters and puzzles)</dd></div>
+          <div><dt>Testing</dt><dd>Played live with real players; I track the stats of everything I build</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="section" id="design">
+      <div class="wrap">
+        <h2>The challenge</h2>
+        <p>I wanted a boss fight that felt fair, clear and surprising at the same time: a fight players couldn't win by just trading hits, where paying attention to the battlefield mattered as much as damage.</p>
+
+        <figure class="diagram">
+          <svg viewBox="0 0 640 380" role="img" aria-labelledby="pt-title pt-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="pt-title">Top-down diagram of the Puppeteer encounter</title>
+            <desc id="pt-desc">The Puppeteer stands at the back of the arena. Mime puppets surround players with invisible walls. More invisible walls are scattered across the arena; they block players and enemies alike.</desc>
+            <rect x="10" y="10" width="620" height="300" rx="14" fill="#2a2e38" stroke="#343946"/>
+            <!-- arena invisible walls -->
+            <g stroke="#7cc4ff" stroke-width="4" stroke-dasharray="10 8" fill="none">
+              <line x1="140" y1="70" x2="140" y2="170"/>
+              <line x1="250" y1="230" x2="380" y2="230"/>
+              <line x1="440" y1="90" x2="520" y2="150"/>
+              <line x1="300" y1="60" x2="360" y2="60"/>
+            </g>
+            <!-- boss -->
+            <circle cx="560" cy="60" r="22" fill="#F5B544"/>
+            <text x="560" y="66" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700" fill="#1a1306">B</text>
+            <path d="M560 82 C 560 120, 470 170, 430 205" stroke="#F5B544" stroke-width="1.5" stroke-dasharray="3 5" fill="none"/>
+            <path d="M545 75 C 470 90, 320 120, 255 140" stroke="#F5B544" stroke-width="1.5" stroke-dasharray="3 5" fill="none"/>
+            <!-- mimes -->
+            <g fill="#f1efe9">
+              <circle cx="255" cy="140" r="14"/><circle cx="430" cy="210" r="14"/><circle cx="470" cy="270" r="14"/>
+            </g>
+            <g font-family="Inter, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#15161b">
+              <text x="255" y="145">M</text><text x="430" y="215">M</text><text x="470" y="275">M</text>
+            </g>
+            <!-- trapped player box -->
+            <rect x="180" y="110" width="50" height="60" fill="none" stroke="#7cc4ff" stroke-width="3" stroke-dasharray="6 5"/>
+            <!-- players -->
+            <g fill="#8be38b">
+              <circle cx="205" cy="140" r="13"/><circle cx="90" cy="120" r="13"/><circle cx="110" cy="250" r="13"/><circle cx="330" cy="275" r="13"/>
+            </g>
+            <g font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#15161b">
+              <text x="205" y="144">P</text><text x="90" y="124">P</text><text x="110" y="254">P</text><text x="330" y="279">P</text>
+            </g>
+            <!-- legend -->
+            <g font-family="Inter, sans-serif" font-size="13" fill="#a9adb8">
+              <circle cx="30" cy="338" r="9" fill="#F5B544"/><text x="46" y="343">Puppeteer (boss)</text>
+              <circle cx="180" cy="338" r="9" fill="#f1efe9"/><text x="196" y="343">Mime puppet</text>
+              <circle cx="310" cy="338" r="9" fill="#8be38b"/><text x="326" y="343">Player</text>
+              <line x1="400" y1="338" x2="440" y2="338" stroke="#7cc4ff" stroke-width="4" stroke-dasharray="10 8"/><text x="450" y="343">Invisible wall</text>
+            </g>
+          </svg>
+          <figcaption>Simplified layout. A mime has boxed in one player; the other walls are hidden across the arena and block everyone.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <h3>The rules I designed</h3>
+          <ul>
+            <li><strong>Mime puppets trap players.</strong> I adapted a monster's grapple and reskinned it: instead of holding you, a mime builds invisible walls around you. Same mechanic, much stronger fantasy.</li>
+            <li><strong>Invisible walls across the arena affect everyone.</strong> Players who investigate find them and use them as cover. Players who rush in run straight into them.</li>
+            <li><strong>Enemies can't see the walls either.</strong> Fairness was a design goal: the monsters have no hidden advantage, so a bad turn comes from a player's choice, not from information they could never have.</li>
+            <li><strong>The Puppeteer keeps the pressure on.</strong> The boss keeps summoning new mimes and casting spells, so stalling behind cover forever isn't an option.</li>
+          </ul>
+
+          <h3>Why it works</h3>
+          <p>The same element (an invisible wall) is a weakness or a tool depending on how the player approaches it. That single rule creates a puzzle inside the combat: communication and teamwork ("there's a wall here, go around!") become part of winning.</p>
+
+          <h3>What I learned</h3>
+          <ul>
+            <li>Reusing a known mechanic with a new fantasy is a cheap way to make an encounter feel fresh and still readable.</li>
+            <li>Hidden information is only fair if it's hidden from everyone and players have a clear way to uncover it.</li>
+            <li>Running the encounter with real players is the fastest playtest there is; I adjust difficulty from what I see at the table and from the numbers I track.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><a href="../../design/index.html">← Back to Game Design</a> · <a href="../../production/index.html">Production</a></div></footer>
+</body>
+</html>
