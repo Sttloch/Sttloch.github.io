@@ -173,3 +173,5 @@ table.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; min-
 @media (max-width: 760px) { .spec { grid-template-columns: 1fr; } }
 
 .matrix th { overflow-wrap: normal; white-space: nowrap; }
+
+.card-grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
