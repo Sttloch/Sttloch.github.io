@@ -69,7 +69,23 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); color: 
 .card .card-art { display: grid; place-items: center; font: 700 2.4rem var(--font-display); color: var(--accent); }
 .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .card-body p { color: var(--muted); margin: 0; }
-.card-cta { margin-top: auto; padding-top: 10px; color: var(--accent); font-weight: 600; }
+.card-cta { margin-top: auto; padding-top: 10px; color: var(--accent); font-weight: 600; transition: transform .15s ease; }
+a.card { box-shadow: 0 0 0 1px var(--line); }
+a.card:hover { box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+a.card:hover .card-cta { transform: translateX(4px); }
+a.card:hover img { filter: brightness(1.08); }
+.card img { transition: filter .15s ease; }
+.card-grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card-tag { font: 600 .72rem/1.2 var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+/* featured case: image beside text, whole block clickable */
+.card-feature { flex-direction: row; margin-top: 8px; }
+.card-feature img { width: 52%; aspect-ratio: auto; min-height: 100%; }
+.card-feature .card-body { padding: 26px 28px; gap: 10px; }
+.card-feature h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0; }
+.mini-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mini-list li { background: var(--surface-2); border-radius: 8px; padding: 8px 12px; font-size: .92rem; color: var(--muted); }
+.mini-list strong { color: var(--text); }
 
 /* lists */
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
@@ -105,6 +121,10 @@ table.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; min-
 @media (max-width: 760px) {
   .hero { padding-top: 40px; }
   .hero-grid, .two-col { grid-template-columns: 1fr; }
+  .card-feature { flex-direction: column; }
+  .card-feature img { width: 100%; aspect-ratio: 16 / 10; min-height: 0; }
+  .card-feature .card-body { padding: 18px 20px 20px; }
+  .mini-list { grid-template-columns: 1fr; }
   body { font-size: 16px; }
   /* Kolor Rush matrix becomes one card per color */
   table.matrix, .matrix tbody, .matrix tr, .matrix th, .matrix td { display: block; width: 100%; }
@@ -118,5 +138,5 @@ table.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; min-
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  a.card:hover { transform: none; }
+  a.card:hover, a.card:hover .card-cta { transform: none; }
 }
