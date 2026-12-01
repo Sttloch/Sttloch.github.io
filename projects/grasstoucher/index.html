@@ -7,7 +7,7 @@
   <meta name="description" content="A colorful clicker where day is for earning and night is for spending, with every upgrade defined as data in Unity.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
@@ -50,16 +50,32 @@
         <p>Clickers are easy to start and easy to abandon: the player clicks, a number goes up, and soon there is nothing to decide. I wanted a clicker anyone could pick up, with a rhythm that keeps asking the player to make choices.</p>
 
         <h3>The core loop: day and night</h3>
-        <div class="two-col">
-          <div class="callout">
-            <span class="eyebrow">Day · earn</span>
-            <p>The grass can be clicked, the auto-clicker runs and bonus items appear. The upgrade buttons are locked.</p>
-          </div>
-          <div class="callout">
-            <span class="eyebrow">Night · spend</span>
-            <p>Clicking and the auto-clicker stop, and the upgrade buttons unlock. The player decides where to invest what they earned.</p>
-          </div>
-        </div>
+        <figure class="diagram">
+          <svg viewBox="0 0 720 260" width="720" height="260" role="img" aria-labelledby="gt-loop-t">
+            <title id="gt-loop-t">Core loop: during the day the player earns points by clicking, catching bonuses and the auto-clicker; at night the player spends them on upgrades, which make the next day stronger</title>
+            <g font-family="Chakra Petch, sans-serif" text-anchor="middle">
+              <rect x="20" y="40" width="280" height="180" rx="16" style="fill:var(--surface-2)"/>
+              <text x="160" y="76" font-size="20" font-weight="700" style="fill:var(--accent)">☀ Day · earn</text>
+              <text x="160" y="112" font-size="15" style="fill:var(--text)">click the grass</text>
+              <text x="160" y="140" font-size="15" style="fill:var(--text)">catch sticks and stones</text>
+              <text x="160" y="168" font-size="15" style="fill:var(--text)">auto-clicker runs</text>
+              <text x="160" y="200" font-size="13" style="fill:var(--muted)">upgrades locked</text>
+              <rect x="420" y="40" width="280" height="180" rx="16" style="fill:var(--surface-2)"/>
+              <text x="560" y="76" font-size="20" font-weight="700" style="fill:#9fb4ff">☾ Night · spend</text>
+              <text x="560" y="112" font-size="15" style="fill:var(--text)">buy upgrades</text>
+              <text x="560" y="140" font-size="15" style="fill:var(--text)">stronger bonuses</text>
+              <text x="560" y="168" font-size="15" style="fill:var(--text)">faster auto-clickers</text>
+              <text x="560" y="200" font-size="13" style="fill:var(--muted)">clicking paused</text>
+              <g style="stroke:var(--accent)" stroke-width="2.5" fill="none">
+                <path d="M300 100 C340 70 380 70 412 100"/><path d="M404 92 L414 101 L401 104"/>
+                <path d="M420 170 C380 200 340 200 308 170"/><path d="M316 178 L306 169 L319 166"/>
+              </g>
+              <text x="360" y="62" font-size="13" style="fill:var(--muted)">points</text>
+              <text x="360" y="222" font-size="13" style="fill:var(--muted)">a stronger day</text>
+            </g>
+          </svg>
+          <figcaption>The player chooses when to switch, so the pace is theirs.</figcaption>
+        </figure>
         <p>Splitting the day this way turns one endless action into two moments: collect, then plan. The player chooses when to switch, so the pace is theirs.</p>
 
         <h3>Feedback on every action</h3>

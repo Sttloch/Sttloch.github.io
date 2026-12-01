@@ -7,62 +7,113 @@
   <meta name="description" content="Leonardo Castillo: game designer and Unity developer from Santiago, Chile.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="index.html">Leonardo Castillo</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="design/index.html">Design</a></li>
+        <li><a href="production/index.html">Production</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <main>
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">Portfolio · 2026</span>
-          <h1>Leonardo Castillo Vilches</h1>
-          <p class="lead">Game designer and Unity developer from Santiago, Chile (UTC-3). I design puzzles and encounters, program my own systems, and lead small teams to ship on time. Open to remote work.</p>
+          <h1>Hi, and welcome to my portfolio!</h1>
+          <p class="lead">I'm Leonardo Castillo Vilches, a Game Designer and Unity Developer based in Santiago, Chile (UTC-3), focused on gameplay systems, puzzles and encounter design.</p>
+          <p>I've built 2D and 3D games in Unity and C#, led multidisciplinary teams, including an international project between Chile and Peru, and I've been designing tabletop RPG encounters as a Dungeon Master since 2019. What I enjoy most is taking an idea and turning it into something people can actually play.</p>
           <div class="links">
+            <a class="btn btn-primary" href="assets/cv/CV_Leonardo_Castillo_EN.pdf">Download CV</a>
             <a class="btn" href="mailto:ldcastillov1@gmail.com">ldcastillov1@gmail.com</a>
             <a class="btn" href="https://www.linkedin.com/in/leonardo-castillo-vilches">LinkedIn</a>
-            <a class="btn" href="https://jamontteam.itch.io">itch.io</a>
           </div>
         </div>
         <img src="assets/img/leonardo.webp" alt="Leonardo explaining a plan on a whiteboard to his team" width="640" height="427">
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-tight" aria-label="In numbers">
       <div class="wrap">
-        <h2>Choose a view</h2>
-        <p class="muted">Same projects, told from the angle of the role you're hiring for.</p>
+        <dl class="stats">
+          <div><dt>Projects</dt><dd>9</dd></div>
+          <div><dt>Teammates on my largest project</dt><dd>16</dd></div>
+          <div><dt>Countries worked across</dt><dd>2</dd></div>
+          <div><dt>Dungeon Master since</dt><dd>2019</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap two-col">
+        <div>
+          <h2>What I work on</h2>
+          <p class="chips"><span class="tag">System Design</span><span class="tag">Puzzle Design</span><span class="tag">Encounter Design</span><span class="tag">Level Design</span><span class="tag">Game Balance</span><span class="tag">Player Experience</span><span class="tag">Playtesting</span><span class="tag">Gameplay Programming</span><span class="tag">Game Production</span></p>
+        </div>
+        <div>
+          <h2>Tools I use</h2>
+          <p class="chips"><span class="tag tag-tool">Unity (main engine)</span><span class="tag tag-tool">C#</span><span class="tag tag-tool">Unreal Engine 5</span><span class="tag tag-tool">Construct 3</span><span class="tag tag-tool">Twine</span><span class="tag tag-tool">FoundryVTT</span><span class="tag tag-tool">5eTools</span><span class="tag tag-tool">Trello</span><span class="tag tag-tool">GitHub</span><span class="tag tag-tool">JetBrains Rider</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p>I care about the moment a player <em>gets it</em>: when a rule clicks and they can predict what will happen before they try it. I've been designing for that moment at the table as a Dungeon Master since 2019, and in my games: color puzzles in Kolor Rush and word puzzles in Quechua in Simi Simi Za. Unity is my main engine because it's accessible for both the team and the players. I work in English and Spanish and I'm open to remote work.</p>
+      </div>
+    </section>
+
+    <section class="section" id="player">
+      <div class="wrap two-col">
+        <div>
+          <h2>Player story</h2>
+          <p>I was playing video games before I could read. I grew up on <strong>StarCraft</strong> and MMORPGs, and over time I fell for games that use the <strong>whole map</strong>, in 2D and 3D: levels with many routes and room for creative strategies, like <strong>Dishonored</strong>, <strong>Commandos</strong>, <strong>Shadow Tactics</strong> and <strong>Hollow Knight</strong>.</p>
+          <p>For puzzles and mystery I keep coming back to <strong>We Were Here</strong>, <strong>Inscryption</strong>, <strong>Portal</strong>, <strong>Outer Wilds</strong> and <strong>Papers, Please</strong>. I also love visual novels and mystery-driven stories: <strong>Ace Attorney</strong>, <strong>Danganronpa</strong>, <strong>VA-11 Hall-A</strong> and the <strong>Persona</strong> series. My Steam library is around 480 games.</p>
+        </div>
+        <div class="callout">
+          <span class="eyebrow">Favorite game &amp; why</span>
+          <h3>Inscryption</h3>
+          <p>It hides a mystery inside its own rules. What starts as a card game keeps revealing that the rules themselves are the puzzle, and every discovery recontextualizes what you thought you knew. It's the best example I know of a game teaching you to read it, then rewarding you for reading it too well.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="views">
+      <div class="wrap">
+        <h2>Two ways to read my work</h2>
+        <p class="muted">The same projects, told from the role you're hiring for.</p>
         <div class="card-grid">
           <a class="card" href="design/index.html">
             <div class="card-art" aria-hidden="true">Design</div>
             <div class="card-body">
               <h3>Game Designer</h3>
-              <p>Puzzles, levels and fair challenge, from a Dungeon Master's table to Unity.</p>
+              <p>Systems, puzzles and encounters, from my D&amp;D table to Unity.</p>
               <span class="card-cta">Open →</span>
             </div>
           </a>
           <a class="card" href="production/index.html">
             <div class="card-art" aria-hidden="true">Production</div>
             <div class="card-body">
-              <h3>Project Manager</h3>
-              <p>Leading teams of up to 10 people to a playable game on a one-week deadline.</p>
+              <h3>Producer / Project Manager</h3>
+              <p>How I organize teams, from 3 people to an international project with 16.</p>
               <span class="card-cta">Open →</span>
             </div>
           </a>
-          <div class="card" aria-disabled="true">
-            <div class="card-art" aria-hidden="true">Code</div>
-            <div class="card-body">
-              <h3>Unity Programmer</h3>
-              <p>Gameplay systems in C#. Coming soon.</p>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="work">
       <div class="wrap">
-        <h2>Featured work</h2>
+        <h2>Projects</h2>
         <p class="muted">Click a project to read the full case.</p>
         <div class="card-grid card-grid-5">
           <a class="card" href="projects/grasstoucher/index.html#design">
@@ -113,7 +164,15 @@
         </div>
       </div>
     </section>
+
+    <section class="section" id="library">
+      <div class="wrap">
+        <h2>My game library</h2>
+        <p>Builds from my team's projects live on itch.io, so you can play them, not just read about them.</p>
+        <div class="links"><a class="btn" href="https://jamontteam.itch.io">Browse the library on itch.io →</a></div>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="wrap">© 2026 Leonardo Castillo Vilches · Santiago, Chile</div></footer>
+  <footer class="footer"><div class="wrap">© 2026 Leonardo Castillo Vilches · Santiago, Chile · <a href="mailto:ldcastillov1@gmail.com">ldcastillov1@gmail.com</a> · <a href="https://www.linkedin.com/in/leonardo-castillo-vilches">LinkedIn</a></div></footer>
 </body>
 </html>

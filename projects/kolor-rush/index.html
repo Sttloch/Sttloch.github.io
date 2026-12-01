@@ -7,7 +7,7 @@
   <meta name="description" content="A 2.5D puzzle platformer where every color does something different depending on the surface it touches.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
@@ -35,6 +35,7 @@
           <div><dt>My role</dt><dd>Game designer, programmer and director</dd></div>
           <div><dt>Team</dt><dd>A team of 3: a sound designer, an artist and me</dd></div>
           <div><dt>Context</dt><dd>University assignment</dd></div>
+          <div><dt>Duration</dt><dd>1 month</dd></div>
           <div><dt>Engine</dt><dd>Unity</dd></div>
           <div><dt>Inspiration</dt><dd><em>Nihilumbra</em></dd></div>
         </dl>
@@ -84,6 +85,36 @@
 
         <h3>Level design</h3>
         <p>We built the levels needed to show every color's mechanics and design. Each level <strong>introduces</strong> a color, <strong>tests</strong> it on its own, and then <strong>combines</strong> it with the colors you already know: speed from yellow plus a green bounce, or a blue bubble to reach a wall you then turn liquid.</p>
+        <figure class="diagram">
+          <svg viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="kr-prog-t">
+            <title id="kr-prog-t">Level progression: each color is introduced, tested on its own, then combined with the colors the player already knows</title>
+            <g font-family="Chakra Petch, sans-serif" font-size="15" text-anchor="middle">
+              <text x="200" y="26" style="fill:var(--muted)">1 · Introduce</text>
+              <text x="390" y="26" style="fill:var(--muted)">2 · Test alone, new surface</text>
+              <text x="600" y="26" style="fill:var(--muted)">3 · Combine</text>
+              <g>
+                <text x="50" y="80" style="fill:#7cc4ff" font-weight="700">Blue</text>
+                <rect x="130" y="52" width="140" height="44" rx="10" style="fill:var(--surface-2)"/><text x="200" y="79" style="fill:var(--text)">bubble rises</text>
+                <rect x="320" y="52" width="140" height="44" rx="10" style="fill:var(--surface-2)"/><text x="390" y="79" style="fill:var(--text)">liquid wall</text>
+                <text x="50" y="160" style="fill:#8be38b" font-weight="700">Green</text>
+                <rect x="130" y="132" width="140" height="44" rx="10" style="fill:var(--surface-2)"/><text x="200" y="159" style="fill:var(--text)">floor jump</text>
+                <rect x="320" y="132" width="140" height="44" rx="10" style="fill:var(--surface-2)"/><text x="390" y="159" style="fill:var(--text)">wall bounce</text>
+                <text x="50" y="240" style="fill:#ffd84d" font-weight="700">Yellow</text>
+                <rect x="130" y="212" width="140" height="44" rx="10" style="fill:var(--surface-2)"/><text x="200" y="239" style="fill:var(--text)">speed</text>
+                <rect x="320" y="212" width="140" height="44" rx="10" style="fill:var(--surface-2)"/><text x="390" y="239" style="fill:var(--text)">energize objects</text>
+              </g>
+              <g style="stroke:var(--muted)" stroke-width="2" fill="none">
+                <path d="M270 74 H316"/><path d="M270 154 H316"/><path d="M270 234 H316"/>
+                <path d="M460 74 C500 74 500 154 520 154"/><path d="M460 154 H520"/><path d="M460 234 C500 234 500 154 520 154"/>
+              </g>
+              <rect x="520" y="104" width="170" height="100" rx="12" style="fill:var(--surface-2);stroke:var(--accent)" stroke-width="2"/>
+              <text x="605" y="140" style="fill:var(--accent)" font-weight="700">Mixed puzzles</text>
+              <text x="605" y="164" font-size="13" style="fill:var(--text)">yellow speed + green</text>
+              <text x="605" y="184" font-size="13" style="fill:var(--text)">bounce, blue + liquid wall</text>
+            </g>
+          </svg>
+          <figcaption>Every color follows the same three steps before it is mixed with the others.</figcaption>
+        </figure>
 
         <img class="case-media" src="../../assets/img/kolor-rush/hero.webp" alt="Kolor Rush: a glowing crystal cave level" width="1024" height="576" loading="lazy">
       </div>
