@@ -175,3 +175,12 @@ table.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; min-
 .matrix th { overflow-wrap: normal; white-space: nowrap; }
 
 .card-grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* The reason: principles list */
+.reason { align-items: start; }
+.reason .lead { color: var(--text); font-size: 1.25rem; max-width: none; }
+.principles { list-style: none; counter-reset: pr; margin: 0; padding: 0; display: grid; gap: 12px; }
+.principles li { counter-increment: pr; position: relative; background: var(--surface); border-radius: var(--radius); padding: 14px 18px 14px 58px; color: var(--muted); font-size: .95rem; }
+.principles li::before { content: "0" counter(pr); position: absolute; left: 18px; top: 13px; font: 700 1rem var(--font-display); color: var(--accent); }
+.principles strong { display: block; color: var(--text); margin-bottom: 2px; }
+.principles a { white-space: nowrap; }
