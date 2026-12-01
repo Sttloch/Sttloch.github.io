@@ -140,3 +140,6 @@ table.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; min-
   html { scroll-behavior: auto; }
   a.card:hover, a.card:hover .card-cta { transform: none; }
 }
+
+.card-grid-5 { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.card-grid-small { grid-template-columns: repeat(auto-fit, minmax(240px, 320px)); }

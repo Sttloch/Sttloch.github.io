@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GrassToucher · Leonardo Castillo</title>
+  <meta name="description" content="A colorful clicker where day is for earning and night is for spending, with every upgrade defined as data in Unity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="../../index.html">Leonardo Castillo</a>
+      <ul>
+        <li><a href="../../design/index.html">Design</a></li>
+        <li><a href="../../production/index.html">Production</a></li>
+        <li><a href="mailto:ldcastillov1@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="case-head">
+      <div class="wrap">
+        <span class="eyebrow">Clicker · Unity · for all ages</span>
+        <h1>GrassToucher</h1>
+        <p class="lead">Day is for earning, night is for spending: a clicker built around one rhythm.</p>
+        <div class="case-media">
+          <img src="../../assets/img/grasstoucher/hero.webp" alt="GrassToucher: a pixel-art character in a forest clearing next to the upgrade panel for grass, multiplier stones and adder sticks" width="560" height="316">
+        </div>
+        <dl class="fact-box">
+          <div><dt>My role</dt><dd>Game design and Unity programming</dd></div>
+          <div><dt>Genre</dt><dd>Clicker / incremental</dd></div>
+          <div><dt>Engine</dt><dd>Unity · C#</dd></div>
+          <div><dt>Systems</dt><dd>Upgrades, bonuses, auto-clicker, day/night</dd></div>
+        </dl>
+        <div class="role-jump">
+          <a class="tag" href="#design">Design</a><a class="tag" href="#code">Code</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="design">
+      <div class="wrap">
+        <h2>Design</h2>
+        <h3>The challenge</h3>
+        <p>Clickers are easy to start and easy to abandon: the player clicks, a number goes up, and soon there is nothing to decide. I wanted a clicker anyone could pick up, with a rhythm that keeps asking the player to make choices.</p>
+
+        <h3>The core loop: day and night</h3>
+        <div class="two-col">
+          <div class="callout">
+            <span class="eyebrow">Day · earn</span>
+            <p>The grass can be clicked, the auto-clicker runs and bonus items appear. The upgrade buttons are locked.</p>
+          </div>
+          <div class="callout">
+            <span class="eyebrow">Night · spend</span>
+            <p>Clicking and the auto-clicker stop, and the upgrade buttons unlock. The player decides where to invest what they earned.</p>
+          </div>
+        </div>
+        <p>Splitting the day this way turns one endless action into two moments: collect, then plan. The player chooses when to switch, so the pace is theirs.</p>
+
+        <h3>Feedback on every action</h3>
+        <ul class="list">
+          <li><strong>Every click answers.</strong> A sprite pops up where the player clicked, floats and fades.</li>
+          <li><strong>Bonuses you can catch.</strong> Sticks and stones appear at random intervals and stay on screen for a few seconds. Catching one shows a floating text with what you got.</li>
+          <li><strong>Three kinds of reward.</strong> Bonuses can give points right away, multiply all points for a while, or multiply points per click for a while.</li>
+        </ul>
+
+        <h3>Progression</h3>
+        <div class="table-wrap">
+          <table class="matrix">
+            <thead><tr><th scope="col">Upgrade</th><th scope="col">What it does</th><th scope="col">How it scales</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Points per click</th><td data-label="What it does">Adds to every click</td><td data-label="How it scales">Value and cost ×1.5 per level</td></tr>
+              <tr><th scope="row">Bonus items</th><td data-label="What it does">Stronger and longer bonuses</td><td data-label="How it scales">Appear more often each level, down to a 2-second floor</td></tr>
+              <tr><th scope="row">Auto-clicker</th><td data-label="What it does">Clicks for you during the day</td><td data-label="How it scales">Faster each level; more auto-clickers up to 10</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Every cost grows by ×1.5 per level, so each purchase is a little harder than the last and the player always has a next goal in sight.</p>
+
+        <div class="two-col">
+          <img class="case-media" src="../../assets/img/grasstoucher/menu.webp" alt="GrassToucher main menu" width="1280" height="720" loading="lazy">
+          <div>
+            <h3>For all ages</h3>
+            <p>Bright colors and one-button interaction: the game can be played by anyone who can click, while the upgrade choices give older players something to optimize.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="code">
+      <div class="wrap">
+        <h2>Code</h2>
+        <p>Every upgrade, bonus and auto-clicker is a <strong>ScriptableObject</strong> with its own values (base amount, cost, growth per level, intervals, limits), so balancing the game means editing data in the Unity inspector.</p>
+        <ul class="list">
+          <li><strong>Two growth curves from one base.</strong> A linear bonus and an exponential bonus share the same base class; the exponential one only overrides how its effect grows.</li>
+          <li><strong>Saves that don't drift.</strong> Progress is saved by level, and values are recalculated from the level on load, which avoids precision errors from storing large numbers.</li>
+          <li><strong>Events for the UI.</strong> The game manager raises events when points change, and the interface listens to them.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><a href="../../design/index.html">← Back to Game Design</a> · <a href="../../index.html">Home</a></div></footer>
+</body>
+</html>
