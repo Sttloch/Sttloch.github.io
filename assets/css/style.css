@@ -147,7 +147,7 @@ table.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; min-
 /* stats strip */
 .section-tight { padding: 28px 0; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 0; }
-.stats div { display: flex; flex-direction: column-reverse; gap: 2px; background: var(--surface); border-radius: var(--radius); padding: 16px 20px; }
+.stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; background: var(--surface); border-radius: var(--radius); padding: 16px 20px; }
 .stats dd { margin: 0; font: 700 2.4rem/1 var(--font-display); color: var(--accent); }
 .stats dt { color: var(--muted); font-size: .9rem; }
 .chips { margin: 0; }
