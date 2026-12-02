@@ -31,7 +31,7 @@
         <dl class="fact-box">
           <div><dt>My role</dt><dd>Dungeon Master: designer of the encounter, map and rules</dd></div>
           <div><dt>Context</dt><dd>Online campaign, running games as DM since 2019</dd></div>
-          <div><dt>Tools</dt><dd>FoundryVTT (play) · 5eTools (building encounters and puzzles)</dd></div>
+          <div><dt>Tools</dt><dd>Dungeon Alchemist (map) · FoundryVTT (play) · 5eTools (building encounters and puzzles)</dd></div>
           <div><dt>Testing</dt><dd>Played live with real players; I track the stats of everything I build</dd></div>
         </dl>
       </div>
@@ -86,6 +86,12 @@
           <figcaption>Simplified layout. A mime has boxed in one player; the other walls are hidden across the arena and block everyone.</figcaption>
         </figure>
 
+        <h3>The map</h3>
+        <figure class="shot" style="margin-bottom:2.5em">
+          <img class="case-media" src="../../assets/img/the-puppeteer/map.webp" alt="Top-down battle map of the Puppeteer's lair, built on a grid: a large checkered courtyard with alchemy tables in the middle, surrounded by wooden and stone rooms, overgrown floors and autumn trees" width="1200" height="1154" loading="lazy">
+          <figcaption>The arena, which I built in Dungeon Alchemist: an open courtyard in the middle, where the invisible walls do their work, and side rooms around it.</figcaption>
+        </figure>
+
         <div class="prose">
           <h3>The rules I designed</h3>
           <ul>
@@ -94,6 +100,21 @@
             <li><strong>Enemies can't see the walls either.</strong> Fairness was a design goal: the monsters have no hidden advantage, so a bad turn comes from a player's choice, not from information they could never have.</li>
             <li><strong>The Puppeteer keeps the pressure on.</strong> The boss keeps summoning new mimes and casting spells, so stalling behind cover forever isn't an option.</li>
           </ul>
+
+          <h3>The boss and the walls, in numbers</h3>
+          <p>The Puppeteer uses a Balhannoth (CR 4) as its base, which I rescaled so its stats were more manageable for the table. The walls have their own rules:</p>
+          <div class="table-wrap">
+            <table class="matrix">
+              <thead><tr><th scope="col">Wall rule</th><th scope="col">Value</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Health</th><td data-label="Value">30</td></tr>
+                <tr><th scope="row">Magic damage</th><td data-label="Value">Immune</td></tr>
+                <tr><th scope="row">Spells cast through a wall</th><td data-label="Value">Counterspelled</td></tr>
+                <tr><th scope="row">At half health (15)</th><td data-label="Value">Windows open in the wall</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Spells can't break the walls or pass through them, so the party has to deal with them by other means. And a wall doesn't just stand or fall: at half health it opens windows, so the battlefield changes as the fight goes on.</p>
 
           <h3>Why it works</h3>
           <p>The same element (an invisible wall) is a weakness or a tool depending on how the player approaches it. That single rule creates a puzzle inside the combat: communication and teamwork ("there's a wall here, go around!") become part of winning.</p>
