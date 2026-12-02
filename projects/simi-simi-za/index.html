@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=20261202a">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261202c">
 </head>
 <body>
   <nav class="site-nav" aria-label="Main">
@@ -28,7 +28,7 @@
         <span class="eyebrow">Educational game · Chile–Peru collaboration</span>
         <h1>Simi Simi Za</h1>
         <p class="lead">Drag syllables, build words in Quechua.</p>
-        <div class="links"><a class="btn btn-primary" href="https://simisimiza.netlify.app">Play it in your browser</a></div>
+        <div class="links"><a class="btn btn-primary" href="https://simisimiza.netlify.app">Play it in your browser</a> <a class="btn" href="https://www.behance.net/gallery/230489491/VideoKillka-Pukllay-Experiencia">See the installation on Behance</a></div>
         <div class="case-media">
           <img src="../../assets/img/simi-simi-za/hero.webp" alt="Simi Simi Za gameplay: a girl character next to wooden syllable tiles over a pixel-art mountain landscape" width="1024" height="576">
         </div>
@@ -37,7 +37,8 @@
           <div><dt>People</dt><dd>With 16 people, Chile–Peru</dd></div>
           <div><dt>Duration</dt><dd>1 week</dd></div>
           <div><dt>Partner</dt><dd>Aura Films (Peru)</dd></div>
-          <div><dt>Shown at</dt><dd>VideoKillka Pukllay, UPC (Peru)</dd></div>
+          <div><dt>Shown at</dt><dd>VideoKillka Pukllay, UPC (Peru), 2025</dd></div>
+          <div><dt>Platform</dt><dd>Browser · projected in the installation</dd></div>
           <div><dt>Play</dt><dd><a href="https://simisimiza.netlify.app">https://simisimiza.netlify.app</a></dd></div>
         </dl>
         <div class="role-jump">
@@ -49,17 +50,59 @@
     <section class="section" id="design">
       <div class="wrap">
         <h2>Design</h2>
-        <h3>The challenge</h3>
-        <p>Take educational content about Quechua and turn it into something a player wants to touch, not a quiz. The core action had to be simple enough for anyone and still be about the language itself.</p>
+        <h3>The brief</h3>
+        <p>Simi Simi Za is the final room of <em>VideoKillka Pukllay</em>, an interactive installation by Aura Films about Quechua and other native languages of Peru in video games. Visitors walk through three zones: a projection that starts when they press a button, characters from Peruvian games introducing themselves in Quechua, and finally a game they can play in Quechua, shown as a large projection. That last zone is this game.</p>
+        <p>The audience was university students from 18 to 25 who like games but mostly don't speak Quechua. So the game had to teach real words to beginners, in a few minutes, standing in front of a projection.</p>
+
         <h3>The core mechanic</h3>
-        <p>Players drag syllables to form Quechua words. The language <em>is</em> the puzzle: every correct word is a small discovery, and the interaction (picking up pieces and fitting them together) explains itself without text-heavy instructions.</p>
+        <p>A girl asks the player, in Spanish, to build a word in Quechua: "Drag syllables and build <em>house</em> in Quechua!" The player drags syllable tiles into wooden slots. The number of slots tells you how many syllables the word has, and some of the tiles are distractors.</p>
         <div class="two-col">
-          <img class="case-media" src="../../assets/img/simi-simi-za/title.webp" alt="Simi Simi Za title screen" width="800" height="450" loading="lazy">
-          <div>
-            <h3>Interface and feedback</h3>
-            <p>A clear title screen, a warm pixel-art style and big, readable tiles keep the focus on the words.</p>
-          </div>
+          <figure class="shot">
+            <img class="case-media" src="../../assets/img/simi-simi-za/clue.webp" alt="Simi Simi Za: the girl's speech bubble gives a clue, 'It's where you live and sleep. It starts with wa...', above two empty slots and four syllable tiles: pe, si, lo, wa" width="1280" height="720" loading="lazy">
+            <figcaption>The clue: what the word means and how it starts.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img class="case-media" src="../../assets/img/simi-simi-za/correct.webp" alt="Simi Simi Za: 'Correct!' appears over the slots wa and si, forming wasi (house); the girl smiles and a next arrow appears" width="1280" height="720" loading="lazy">
+            <figcaption>wa + si = <em>wasi</em>, house. The girl smiles and the next arrow appears.</figcaption>
+          </figure>
         </div>
+
+        <h3>Clues instead of answers</h3>
+        <p>Nobody is expected to know Quechua, so the speech bubble alternates between the request and a clue that mixes meaning and sound: "It's where you live and sleep. It starts with <em>wa</em>…", "Something tasty… sounds like <em>su</em>…", "It has a repeated rhythm: <em>tan</em>… and again." The player always has a way in, and learns how the word sounds while solving it.</p>
+
+        <h3>Feedback</h3>
+        <ul class="list">
+          <li><strong>Correct:</strong> "¡Correcto!" in big pixel letters, the girl smiles, and an arrow to the next word appears.</li>
+          <li><strong>Incorrect:</strong> "¡Incorrecto!" and the player tries again, with no penalty.</li>
+        </ul>
+
+        <h3>Difficulty curve</h3>
+        <figure class="diagram">
+          <svg viewBox="0 0 720 230" width="720" height="230" role="img" aria-labelledby="ssz-curve-t">
+            <title id="ssz-curve-t">Difficulty curve: it starts with two-syllable words among four tiles, like wasi (house), sumaq (tasty), wayna (young man) and tanta (bread), then longer words with more tiles, and ends with a five-syllable phrase, kantamunani (I love you)</title>
+            <g font-family="Chakra Petch, sans-serif" text-anchor="middle">
+              <rect x="10" y="40" width="210" height="150" rx="14" style="fill:var(--surface-2)"/>
+              <text x="115" y="74" font-size="17" font-weight="700" style="fill:var(--accent)">2 syllables</text>
+              <text x="115" y="98" font-size="13" style="fill:var(--muted)">4 tiles</text>
+              <text x="115" y="130" font-size="15" style="fill:var(--text)">wasi · sumaq</text>
+              <text x="115" y="154" font-size="15" style="fill:var(--text)">wayna · tanta</text>
+              <rect x="255" y="40" width="210" height="150" rx="14" style="fill:var(--surface-2)"/>
+              <text x="360" y="74" font-size="17" font-weight="700" style="fill:var(--accent)">Longer words</text>
+              <text x="360" y="98" font-size="13" style="fill:var(--muted)">more slots, more tiles</text>
+              <text x="360" y="130" font-size="15" style="fill:var(--text)">3 and 4 syllables</text>
+              <text x="360" y="154" font-size="15" style="fill:var(--text)">more distractors</text>
+              <rect x="500" y="40" width="210" height="150" rx="14" style="fill:var(--surface-2);stroke:var(--accent)" stroke-width="2"/>
+              <text x="605" y="74" font-size="17" font-weight="700" style="fill:var(--accent)">A full phrase</text>
+              <text x="605" y="98" font-size="13" style="fill:var(--muted)">5 syllables</text>
+              <text x="605" y="130" font-size="15" style="fill:var(--text)">kantamunani</text>
+              <text x="605" y="154" font-size="13" style="fill:var(--muted)">"I love you"</text>
+              <g style="stroke:var(--muted)" stroke-width="2" fill="none"><path d="M220 115 H251"/><path d="M465 115 H496"/><path d="M244 109 L252 115 L244 121"/><path d="M489 109 L497 115 L489 121"/></g>
+              <text x="360" y="222" font-size="13" style="fill:var(--muted)">The last word is a message to the visitor, not just vocabulary.</text>
+            </g>
+          </svg>
+          <figcaption>Words grow from two syllables to a five-syllable phrase, with more tiles to choose from.</figcaption>
+        </figure>
+        <img class="case-media" src="../../assets/img/simi-simi-za/phrase.webp" alt="Simi Simi Za final round: five slots, four filled with kan, ta, mu, na, while tiles lo, pe and ni remain; the request is 'I love you' in Quechua" width="1280" height="720" loading="lazy">
       </div>
     </section>
 
@@ -73,11 +116,12 @@
     <section class="section" id="production">
       <div class="wrap">
         <h2>Production</h2>
-        <p>As co-director, I worked across two countries with Aura Films (Peru), turning educational content into playable mechanics. The game was exhibited at VideoKillka Pukllay at UPC.</p>
+        <p>As co-director, I worked across two countries with Aura Films (Peru), turning educational content into playable mechanics. The game had to fit into a larger installation: it was the closing zone, projected at full size, and it had to be understood without anyone explaining it. It was exhibited at VideoKillka Pukllay at UPC in 2025.</p>
         <h3>What I learned</h3>
         <ul>
           <li>With a content partner, the designer's job is translation: from what they want people to learn, to what the player actually does.</li>
-                  </ul>
+          <li>When the game is one part of a bigger experience, it has to fit the room: its pace, its audience and how long people stay.</li>
+        </ul>
       </div>
     </section>
   </main>

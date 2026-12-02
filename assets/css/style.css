@@ -193,3 +193,9 @@ main, footer { scroll-margin-top: 0; }
 .footer { padding-bottom: 88px; }
 @media (max-width: 600px) { .home-fab { right: 14px; bottom: 14px; padding: 12px; } .home-fab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
 @media (prefers-reduced-motion: reduce) { .home-fab { transition: none; } }
+
+/* Screenshot figures with captions */
+figure.shot { margin: 0; }
+figure.shot .case-media { margin: 0; }
+figure.shot figcaption { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+.wrap > h3 { margin-top: 2em; }
